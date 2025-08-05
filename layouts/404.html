@@ -1,0 +1,45 @@
+{{ define "main" }}
+<div class="error-page">
+    <header class="error-header">
+        <h1>404 - Page Not Found</h1>
+        <p>Sorry, the page you're looking for doesn't exist.</p>
+    </header>
+    
+    <div class="error-content">
+        <p>You might want to try:</p>
+        <ul>
+            <li><a href="{{ "/" | relURL }}">Going back to the homepage</a></li>
+            <li><a href="{{ "/categories/" | relURL }}">Browsing by categories</a></li>
+            <li><a href="{{ "/tags/" | relURL }}">Exploring tags</a></li>
+        </ul>
+    </div>
+</div>
+
+<style>
+.error-page {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.error-header h1 {
+    font-size: var(--font-size-4xl);
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-lg);
+}
+
+.error-content {
+    margin-top: var(--spacing-2xl);
+}
+
+.error-content ul {
+    list-style: none;
+    padding: 0;
+    margin: var(--spacing-xl) 0;
+}
+
+.error-content li {
+    margin: var(--spacing-md) 0;
+}
+</style>
+{{ end }}

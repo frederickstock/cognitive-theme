@@ -1,0 +1,42 @@
+baseURL = 'https://example.com'
+languageCode = 'en-us'
+title = 'Cognitive Theme Demo'
+theme = 'cognitive'
+paginate = 5
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+
+[params]
+  description = "A demo site for the Cognitive Hugo theme"
+  author = "Demo Author"
+  homeTitle = "Cognitive Demo"
+  homeDescription = "Showcasing the Cognitive Hugo theme"
+  showRelated = true
+  showPoweredBy = true
+  footerText = "All rights reserved."
+  mainSections = ["posts"]
+  
+  [params.sidebar]
+    showRecentPosts = true
+    showCategories = true
+    showTags = true
+
+[menu]
+  [[menu.main]]
+    name = "Home"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "Categories"
+    url = "/categories/"
+    weight = 2
+  [[menu.main]]
+    name = "Tags"
+    url = "/tags/"
+    weight = 3
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 4

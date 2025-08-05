@@ -1,0 +1,13 @@
+name = "Cognitive"
+license = "Apache-2.0"
+licenselink = "https://github.com/fred/cognitive-theme/blob/main/LICENSE"
+description = "A clean and modern Hugo theme with sidebar layout, responsive design, and support for categories and tags"
+homepage = "https://github.com/fred/cognitive-theme"
+demosite = "https://cognitive-theme-demo.netlify.app/"
+tags = ["blog", "clean", "modern", "minimal", "responsive", "categories", "tags", "sidebar", "widgets"]
+features = ["categories", "tags", "responsive", "clean-design", "modern", "seo-friendly", "sidebar", "widgets", "pagination"]
+min_version = "0.87.0"
+
+[author]
+  name = "Fred"
+  homepage = "https://github.com/fred"

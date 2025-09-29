@@ -17,10 +17,12 @@
         <main class="main">
             {{ block "main" . }}{{ end }}
         </main>
-        
+
+        {{ if .Site.Params.showSidebar }}
         <aside class="sidebar">
             {{ partial "sidebar.html" . }}
         </aside>
+        {{ end }}
     </div>
     
     {{ partial "footer.html" . }}

@@ -2,7 +2,7 @@
 
 All notable changes to the Cognitive Hugo theme will be documented in this file.
 
-## [Unreleased]
+## [1.2.0] - 2025-09-29
 
 ### ✨ RSS Feed Enhancement
 - **RSS Subscription System**: Added comprehensive RSS feed support with visual subscription options

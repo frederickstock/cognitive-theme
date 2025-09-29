@@ -22,6 +22,13 @@ paginate = 5
     showRecentPosts = true
     showCategories = true
     showTags = true
+    showRSS = true
+
+  [params.rss]
+    showInHeader = true
+    showInFooter = true
+    showOnTaxonomyPages = true
+    description = "Subscribe to get the latest posts delivered to your RSS reader"
 
 [menu]
   [[menu.main]]

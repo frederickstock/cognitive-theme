@@ -3,6 +3,17 @@
     <header class="taxonomy-header">
         <h1 class="taxonomy-title">Tag: #{{ .Title }}</h1>
         <p class="taxonomy-count">{{ .Data.Terms.Len }} {{ if eq .Data.Terms.Len 1 }}post{{ else }}posts{{ end }}</p>
+
+        {{ if .Site.Params.rss.showOnTaxonomyPages }}
+        <div class="taxonomy-rss">
+            {{ with .OutputFormats.Get "rss" }}
+            <a href="{{ .Permalink }}" class="taxonomy-rss-link" title="Subscribe to RSS feed for #{{ $.Title }} tag">
+                <img src="{{ "images/rss.svg" | relURL }}" alt="RSS Feed" class="rss-icon">
+                Subscribe to this tag
+            </a>
+            {{ end }}
+        </div>
+        {{ end }}
     </header>
     
     <div class="posts">

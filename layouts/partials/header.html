@@ -26,6 +26,17 @@
                 </ul>
             </nav>
             {{ end }}
+
+            {{ if .Site.Params.rss.showInHeader }}
+            <div class="header-secondary">
+                {{ with .OutputFormats.Get "rss" }}
+                <a href="{{ .Permalink }}" class="rss-link" title="{{ $.Site.Params.rss.description | default "Subscribe to RSS feed" }}">
+                    <img src="{{ "images/rss.svg" | relURL }}" alt="RSS Feed" class="rss-icon">
+                    RSS
+                </a>
+                {{ end }}
+            </div>
+            {{ end }}
         </div>
     </div>
 </header>

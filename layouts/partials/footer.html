@@ -1,6 +1,18 @@
 <footer class="footer">
     <div class="footer-container">
         <p>&copy; {{ now.Format "2006" }} {{ .Site.Title }}. {{ .Site.Params.footerText | default "All rights reserved." }}</p>
+
+        {{ if .Site.Params.rss.showInFooter }}
+        <div class="footer-rss">
+            {{ with .OutputFormats.Get "rss" }}
+            <a href="{{ .Permalink }}" class="footer-rss-link" title="{{ $.Site.Params.rss.description | default "Subscribe to RSS feed" }}">
+                <img src="{{ "images/rss.svg" | relURL }}" alt="RSS Feed" class="rss-icon">
+                Subscribe via RSS
+            </a>
+            {{ end }}
+        </div>
+        {{ end }}
+
         {{ if .Site.Params.showPoweredBy }}
         <p>Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> & Cognitive theme</p>
         {{ end }}

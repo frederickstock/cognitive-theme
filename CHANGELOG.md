@@ -2,6 +2,37 @@
 
 All notable changes to the Cognitive Hugo theme will be documented in this file.
 
+## [Unreleased]
+
+### ✨ RSS Feed Enhancement
+- **RSS Subscription System**: Added comprehensive RSS feed support with visual subscription options
+- **RSS Configuration**: New `params.rss` configuration section with customizable display options
+- **RSS Icons**: Added RSS icon SVG asset with proper orange styling (#ff6600)
+- **Header RSS**: RSS subscription link in header navigation (configurable)
+- **Footer RSS**: RSS subscription button in footer with hover effects
+- **Sidebar RSS Widget**: New RSS widget showing main feed and category/tag specific feeds
+- **Taxonomy RSS**: RSS subscription buttons on category and tag pages
+- **RSS Styling**: Comprehensive CSS styling for all RSS elements with responsive design
+
+### 🔧 RSS Features
+- RSS autodiscovery already implemented (maintained existing functionality)
+- Category-specific RSS feeds (`/categories/{category}/index.xml`)
+- Tag-specific RSS feeds (`/tags/{tag}/index.xml`)
+- Main site RSS feed (`/index.xml`)
+- Posts-only RSS feed (`/posts/index.xml`)
+- Configurable RSS descriptions and display options
+
+### 📁 File Changes
+- `static/images/rss.svg`: New RSS icon asset
+- `layouts/partials/header.html`: Added RSS link in header
+- `layouts/partials/footer.html`: Added RSS subscription section
+- `layouts/partials/widgets/rss.html`: New RSS subscription widget
+- `layouts/partials/sidebar.html`: Include RSS widget
+- `layouts/taxonomy/category.html`: Added RSS subscription button
+- `layouts/taxonomy/tag.html`: Added RSS subscription button
+- `static/css/style.css`: Added comprehensive RSS styling
+- `exampleSite/hugo.toml`: Added RSS configuration examples
+
 ## [1.1.0] - 2025-09-29
 
 ### 🎨 Design Overhaul

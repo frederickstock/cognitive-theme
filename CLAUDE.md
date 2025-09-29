@@ -92,6 +92,35 @@ categories: ["Category1", "Category2"]
 tags: ["tag1", "tag2"]
 ```
 
+## RSS Feed Configuration
+
+The theme includes comprehensive RSS feed support with multiple subscription options.
+
+### RSS Configuration Options
+```toml
+[params.rss]
+  showInHeader = true           # Show RSS link in header navigation
+  showInFooter = true           # Show RSS subscription link in footer
+  showOnTaxonomyPages = true    # Show RSS buttons on category/tag pages
+  description = "Subscribe to get the latest posts delivered to your RSS reader"
+
+[params.sidebar]
+  showRSS = true               # Show RSS widget in sidebar (when sidebar enabled)
+```
+
+### Available RSS Feeds
+- **Main Feed**: `/index.xml` - All posts
+- **Posts Feed**: `/posts/index.xml` - Posts only
+- **Category Feeds**: `/categories/{category}/index.xml` - Category-specific
+- **Tag Feeds**: `/tags/{tag}/index.xml` - Tag-specific
+
+### RSS Features
+- RSS autodiscovery for browsers and feed readers
+- Visual RSS icons in header, footer, and sidebar
+- Category and tag-specific subscription options
+- Responsive design for mobile devices
+- Configurable descriptions and display options
+
 ## Hugo Module Support
 
 This theme supports Hugo modules. The module path is `github.com/fred/cognitive-theme` and requires Hugo Extended 0.87.0+ and Go 1.18+.

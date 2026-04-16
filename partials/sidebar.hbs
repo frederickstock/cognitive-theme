@@ -1,0 +1,47 @@
+{{#get "posts" limit="5"}}
+<div class="widget">
+    <h3 class="widget-title">Recent Posts</h3>
+    <div class="widget-content">
+        <ul class="widget-list">
+            {{#foreach posts}}
+            <li class="widget-list-item">
+                <a href="{{url}}" class="widget-list-link">
+                    {{title}}
+                    <span class="widget-list-meta">{{date format="MMMM D, YYYY"}}</span>
+                </a>
+            </li>
+            {{/foreach}}
+        </ul>
+    </div>
+</div>
+{{/get}}
+
+{{#get "tags" limit="20" order="count.posts desc"}}
+<div class="widget">
+    <h3 class="widget-title">Tags</h3>
+    <div class="widget-content">
+        <div class="widget-taglist">
+            {{#foreach tags}}
+            <a href="{{url}}" class="widget-taglist-link">
+                {{name}}
+                <span class="widget-taglist-counter">({{count.posts}})</span>
+            </a>
+            {{/foreach}}
+        </div>
+    </div>
+</div>
+{{/get}}
+
+<div class="widget">
+    <h3 class="widget-title">RSS</h3>
+    <div class="widget-content">
+        <div class="widget-rss">
+            <a href="{{@site.url}}/rss/" class="widget-rss-link">
+                <svg class="rss-icon-small" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M6.503 20.752c0 1.794-1.456 3.248-3.251 3.248S0 22.546 0 20.752s1.456-3.248 3.252-3.248 3.251 1.454 3.251 3.248zM1.669 2.956c14.187 0 19.375 5.188 19.375 19.375v1.669c0 .92-.746 1.667-1.667 1.667H17.71c-.92 0-1.667-.747-1.667-1.667v-1.669c0-10.084-3.959-14.042-14.042-14.042H.332C-.588 7.289-1.334 6.542-1.334 5.622V3.956c0-.92.746-1.667 1.667-1.667h.336zM1.668 10.956c7.375 0 12.042 4.667 12.042 12.042v1.669c0 .92-.746 1.667-1.667 1.667h-1.667c-.92 0-1.667-.747-1.667-1.667v-1.669c0-4.125-1.917-6.042-6.042-6.042h-1.667c-.92 0-1.667-.746-1.667-1.667v-1.666c0-.92.747-1.667 1.667-1.667h.668z"/>
+                </svg>
+                All Posts
+            </a>
+        </div>
+    </div>
+</div>

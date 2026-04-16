@@ -1,0 +1,22 @@
+{{!< default}}
+
+{{#page}}
+<article class="post">
+    <header class="post-header">
+        <h1 class="post-title">{{title}}</h1>
+        {{#if custom_excerpt}}
+        <p class="post-excerpt">{{custom_excerpt}}</p>
+        {{/if}}
+    </header>
+
+    {{#if feature_image}}
+    <figure class="post-feature-image">
+        <img src="{{feature_image}}" alt="{{title}}">
+    </figure>
+    {{/if}}
+
+    <div class="post-content gh-content">
+        {{content}}
+    </div>
+</article>
+{{/page}}

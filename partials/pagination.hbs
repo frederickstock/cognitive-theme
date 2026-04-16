@@ -1,0 +1,11 @@
+<nav class="pagination" role="navigation" aria-label="Pagination">
+    {{#if prev}}
+    <a class="pagination-prev" href="{{prev}}">← Newer Posts</a>
+    {{/if}}
+
+    <span class="pagination-info">Page {{page}} of {{pages}}</span>
+
+    {{#if next}}
+    <a class="pagination-next" href="{{next}}">Older Posts →</a>
+    {{/if}}
+</nav>

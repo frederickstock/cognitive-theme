@@ -1,0 +1,23 @@
+{{!< default}}
+
+{{#tag}}
+<div class="taxonomy-page">
+    <header class="taxonomy-header">
+        <h1 class="taxonomy-title">#{{name}}</h1>
+        {{#if description}}
+        <p class="taxonomy-description">{{description}}</p>
+        {{/if}}
+        <p class="taxonomy-count">
+            {{plural ../pagination.total empty="No posts" singular="% post" plural="% posts"}}
+        </p>
+    </header>
+</div>
+{{/tag}}
+
+<div class="posts">
+    {{#foreach posts}}
+    {{> post-card}}
+    {{/foreach}}
+</div>
+
+{{pagination}}

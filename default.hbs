@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="{{@site.locale}}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{meta_title}}</title>
+    <meta name="description" content="{{meta_description}}">
+    <link rel="stylesheet" href="{{asset "css/style.css"}}">
+    {{ghost_head}}
+</head>
+<body class="{{body_class}}">
+
+    {{> header}}
+
+    <div class="container{{#if @custom.show_sidebar}} with-sidebar{{/if}}">
+        <main class="main">
+            {{{body}}}
+        </main>
+
+        {{#if @custom.show_sidebar}}
+        <aside class="sidebar">
+            {{> sidebar}}
+        </aside>
+        {{/if}}
+    </div>
+
+    {{> footer}}
+
+    {{ghost_foot}}
+</body>
+</html>

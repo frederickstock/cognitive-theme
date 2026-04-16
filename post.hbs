@@ -1,0 +1,59 @@
+{{!< default}}
+
+{{#post}}
+<article class="post">
+    <header class="post-header">
+        <h1 class="post-title">{{title}}</h1>
+        <div class="post-meta">
+            <time class="post-date" datetime="{{date format="YYYY-MM-DD"}}">
+                {{date format="MMMM D, YYYY"}}
+            </time>
+            {{#primary_tag}}
+            <a href="{{url}}" class="category">{{name}}</a>
+            {{/primary_tag}}
+            <span class="reading-time">{{reading_time}}</span>
+        </div>
+    </header>
+
+    {{#if feature_image}}
+    <figure class="post-feature-image">
+        <img src="{{feature_image}}" alt="{{title}}">
+    </figure>
+    {{/if}}
+
+    <div class="post-content gh-content">
+        {{content}}
+    </div>
+
+    {{#if tags}}
+    <footer class="post-footer">
+        <div class="post-tags">
+            {{#foreach tags}}
+            <a href="{{url}}" class="tag">#{{name}}</a>
+            {{/foreach}}
+        </div>
+    </footer>
+    {{/if}}
+</article>
+
+{{#if @custom.show_related_posts}}
+{{#get "posts" filter="tags:[{{primary_tag.slug}}]+id:-{{id}}" limit="3"}}
+{{#if posts}}
+<section class="related-posts">
+    <h3>Related Posts</h3>
+    <div class="related-posts-grid">
+        {{#foreach posts}}
+        <article class="related-post">
+            <h4><a href="{{url}}">{{title}}</a></h4>
+            <time class="post-date" datetime="{{date format="YYYY-MM-DD"}}">{{date format="MMMM D, YYYY"}}</time>
+            {{#if custom_excerpt}}
+            <p>{{custom_excerpt}}</p>
+            {{/if}}
+        </article>
+        {{/foreach}}
+    </div>
+</section>
+{{/if}}
+{{/get}}
+{{/if}}
+{{/post}}

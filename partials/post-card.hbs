@@ -1,0 +1,41 @@
+<article class="post-summary">
+    <header class="post-summary-header">
+        <h2 class="post-summary-title">
+            <a href="{{url}}">{{title}}</a>
+        </h2>
+        <div class="post-summary-meta">
+            <time class="post-date" datetime="{{date format="YYYY-MM-DD"}}">
+                {{date format="MMMM D, YYYY"}}
+            </time>
+            {{#primary_tag}}
+            <div class="post-categories">
+                <a href="{{url}}" class="category">{{name}}</a>
+            </div>
+            {{/primary_tag}}
+        </div>
+    </header>
+
+    {{#if custom_excerpt}}
+    <div class="post-summary-content">
+        {{custom_excerpt}}
+        <br>
+        <a href="{{url}}" class="read-more">Read more →</a>
+    </div>
+    {{else if excerpt}}
+    <div class="post-summary-content">
+        {{excerpt words="30"}}
+        <br>
+        <a href="{{url}}" class="read-more">Read more →</a>
+    </div>
+    {{/if}}
+
+    {{#if tags}}
+    <footer class="post-summary-footer">
+        <div class="post-tags">
+            {{#foreach tags}}
+            <a href="{{url}}" class="tag">#{{name}}</a>
+            {{/foreach}}
+        </div>
+    </footer>
+    {{/if}}
+</article>
